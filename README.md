@@ -55,11 +55,11 @@ It exposes live inverter telemetry directly to **eWeLink**, **Home Assistant**, 
 
 | Arabic Dashboard (`RTL`) | English Dashboard (`LTR`) |
 | :---: | :---: |
-| <img src="assets/dashboard_ar.png" alt="Arabic Dashboard" width="100%"> | <img src="assets/dashboard_en.png" alt="English Dashboard" width="100%"> |
+| <img src="Soler2Matter/assets/dashboard_ar.png" alt="Arabic Dashboard" width="100%"> | <img src="Soler2Matter/assets/dashboard_en.png" alt="English Dashboard" width="100%"> |
 
 | Dynamic Sensor Mapping (`/mapping`) | Settings & Dual Source (`/settings`) |
 | :---: | :---: |
-| <img src="assets/mapping.png" alt="Sensor Mapping" width="100%"> | <img src="assets/settings.png" alt="Settings Page" width="100%"> |
+| <img src="Soler2Matter/assets/mapping.png" alt="Sensor Mapping" width="100%"> | <img src="Soler2Matter/assets/settings.png" alt="Settings Page" width="100%"> |
 
 ---
 
