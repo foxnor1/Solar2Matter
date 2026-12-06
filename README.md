@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Solar2Matter Banner" width="100%">
+  <img src="Solar2Matter/assets/banner.png" alt="Solar2Matter Banner" width="100%">
 </p>
 
 <h1 align="center">⚡ Solar2Matter</h1>
@@ -69,7 +69,7 @@ It exposes live inverter telemetry directly to **eWeLink**, **Home Assistant**, 
 > Voltronic RS232 ports operate at **±12V**. Never connect the inverter cable directly to ESP32 GPIO pins. Always use a **MAX3232** level shifter powered from **`3V3` ONLY** (do **not** use `5V` or legacy `MAX232` chips).
 
 <p align="center">
-  <img src="assets/wiring_max3232.png" alt="MAX3232 Wiring Diagram" width="90%">
+  <img src="Solar2Matter/assets/wiring_max3232.png" alt="MAX3232 Wiring Diagram" width="90%">
 </p>
 
 ### 1. TTL Side (`XIAO` ↔ `MAX3232`)
