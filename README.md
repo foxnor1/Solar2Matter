@@ -149,7 +149,8 @@ Integrate seamlessly with **Home Assistant (RESTful Sensor)** or **Node-RED**:
 
 This project builds upon open-source libraries, community protocols, and hardware documentation:
 
-- **[Solar2MQTT](https://github.com/)** — Inspiration for the `/ws-status` live WebSocket JSON telemetry structure and Voltronic inverter monitoring architecture.
+- **[Solar2MQTT by softwarecrash](https://github.com/softwarecrash/Solar2MQTT)** — Inspiration for the `/ws-status` live WebSocket JSON telemetry structure and Voltronic inverter monitoring architecture.
+-
 - **Voltronic Power / Axpert PI30 Serial Protocol** — Community-documented RS232 command specification (`QMOD`, `QPIGS`, `QPIWS`) and `CRC16-XMODEM` framing used for standalone direct inverter communication.
 - **[Espressif `arduino-esp32`](https://github.com/espressif/arduino-esp32) & [ESP-Matter](https://github.com/espressif/esp-matter)** — Core ESP32 Arduino framework and native Matter over Wi-Fi SDK (`Matter.h`).
 - **[ArduinoJson](https://github.com/bblanchon/ArduinoJson)** by Benoît Blanchon — Lightweight JSON filtering and serialization.
